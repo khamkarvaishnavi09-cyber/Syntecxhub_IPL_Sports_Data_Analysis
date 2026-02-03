@@ -1,0 +1,15 @@
+Top Run Scorers:
+batter
+V Kohli          240
+Rohit Sharma     149
+Raina            126
+KL Rahul         100
+MS Dhoni          90
+Warner            68
+Pollard           60
+Hardik Pandya     60
+
+Team Win Rates:
+CSK    75.0
+MI     50.0
+RCB    50.0

@@ -1,0 +1,15 @@
+match_id,inning,batting_team,bowling_team,over,ball,batter,bowler,batsman_runs
+1,1,CSK,MI,1,1,MS Dhoni,Bumrah,20
+1,1,CSK,MI,1,2,MS Dhoni,Bumrah,50
+1,1,CSK,MI,1,3,Raina,Bumrah,86
+2,1,RCB,KKR,2,1,V Kohli,Narine,100
+2,1,RCB,KKR,2,2,V Kohli,Narine,80
+3,1,MI,CSK,3,1,Rohit Sharma,Chahar,60
+3,1,MI,CSK,3,2,Rohit Sharma,Chahar,89
+4,1,SRH,RCB,4,1,Warner,Siraj,68
+5,1,MI,DC,5,1,Pollard,Rabada,60
+6,1,CSK,KKR,6,1,MS Dhoni,Varun,20
+7,1,RCB,MI,7,1,V Kohli,Bumrah,60
+8,1,CSK,DC,8,1,Raina,Ashwin,40
+9,1,GT,RR,9,1,Hardik Pandya,Chahal,60
+10,1,LSG,RCB,10,1,KL Rahul,Siraj,100
